@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f43f5e"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<radialGradient id="r" cx="50%" cy="40%" r="70%"><stop stop-color="white" stop-opacity=".22"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<circle cx="650" cy="90" r="180" fill="url(#r)"/>
+<circle cx="120" cy="420" r="140" fill="url(#r)"/>
+<g opacity=".18" stroke="white"><path d="M0 380 L800 260"/><path d="M0 430 L800 310"/><path d="M0 480 L800 360"/></g>
+<text x="60" y="120" fill="white" font-family="Arial, sans-serif" font-size="26" font-weight="bold" opacity=".7">PIXELDZ ORIGINAL</text>
+<text x="60" y="310" fill="white" font-family="Arial, sans-serif" font-size="58" font-weight="900">SHADOW RUNNER</text>
+<text x="60" y="390" fill="white" font-family="Arial, sans-serif" font-size="90">🏃</text>
+</svg>

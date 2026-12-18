@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background:
+    radial-gradient(circle at 20% 0%, rgba(139,92,246,.16), transparent 32rem),
+    radial-gradient(circle at 85% 10%, rgba(34,211,238,.12), transparent 28rem),
+    #07070b;
+  color: #f8fafc;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+::selection { background: #8b5cf6; color: white; }
+
+.glass {
+  background: linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+  border: 1px solid rgba(255,255,255,.10);
+  backdrop-filter: blur(18px);
+}
+
+.grid-floor {
+  background-image:
+    linear-gradient(rgba(139,92,246,.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139,92,246,.15) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #fff 10%, #c4b5fd 48%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.card-3d:hover {
+  transform: translateY(-8px) rotateX(3deg) rotateY(-4deg) scale(1.015);
+  box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 40px rgba(139,92,246,.18);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-16px) rotate(-3deg); }
+}
+.float-slow { animation: float 7s ease-in-out infinite; }
+.float-slower { animation: float 9s ease-in-out infinite; }
+
+@keyframes shine {
+  from { transform: translateX(-120%); }
+  to { transform: translateX(220%); }
+}
+.shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,.18) 50%, transparent 75%);
+  transform: translateX(-120%);
+}
+.shine:hover::after { animation: shine .8s ease; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
